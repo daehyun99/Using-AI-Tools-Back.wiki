@@ -6,4 +6,4 @@ Welcome to the Using-AI-Tools wiki!
     - [v0.2.0](https://github.com/daehyun99/Using-AI-Tools/milestone/2)
 
 
-- [ENV](/ENV.md)
+- [ENV](https://github.com/daehyun99/Using-AI-Tools/wiki/ENV)
