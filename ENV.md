@@ -18,6 +18,10 @@ DEEPL_API_KEY = ""
 
 OPENAI_API_KEY = ""
 
+OPENAI_BASE_URL = ""
+
+OPENAI_MODEL = ""
+
 PYTHON_DONT_WRITE_BYTECODE = "True"
 
 ENV = "development"
