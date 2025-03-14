@@ -1,23 +1,3 @@
-## 디렉토리 구조
-```
-app
-├─common
-│  └─config.py
-├─errors
-│  └─exceptions.py
-├─routes
-│  ├─VideoManager.py
-│  ├─Translater.py
-│  └─PipeLine.py
-├─services
-│  ├─videomanage.py
-│  └─llm_models.py
-├─temp
-│  ├─docs.py
-│  └─videos.py
-└─main.py
-```
-
 ## 환경설정
 - [FFmpeg 설치 필요](https://www.ffmpeg.org/download.html)
 ```sh
