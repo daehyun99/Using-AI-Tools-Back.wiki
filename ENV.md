@@ -14,7 +14,7 @@ pip install -y python-dotenv uvicorn fastapi pdf2zh openai-whisper python-docx y
 
 ## .env 생성 및 설정
 ```
-DEEPL_API_KEY = ""
+DEEPL_AUTH_KEY = ""
 
 OPENAI_API_KEY = ""
 
