@@ -10,4 +10,6 @@
 
 - [ENV](https://github.com/daehyun99/Using-AI-Tools/wiki/ENV)
 
-- [아키텍쳐 및 파일 구조](https://github.com/daehyun99/Using-AI-Tools/wiki/구조)
+- [DIR](https://github.com/daehyun99/Using-AI-Tools/wiki/DIR)
+
+- [error-codes](https://github.com/daehyun99/Using-AI-Tools/wiki/error-codes)

@@ -1,17 +1,8 @@
-# 아키텍쳐 및 파일 구조
-
-## Layered Architechure
-```mermaid
-graph TD;
-    Manager["Presentation (Manager.py)"] --> manage["Business (manage.py)"]; 
-    manage --> Persistence["Persistence"]; 
-    Persistence --> Database["Database"];
-```
-
-## 파일 구조
+## Dir
 ```
 app
 ├─common
+│  ├─response.py
 │  └─config.py
 ├─errors
 │  └─exceptions.py

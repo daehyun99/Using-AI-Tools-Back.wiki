@@ -1,15 +1,44 @@
-# 각 계층 별 API 형태
-
+## Layered Architechure
 ```mermaid
 graph TD;
-    Manager["Presentation (Manager.py)"] --> manage["Business (manage.py)"]; 
-    manage --> Persistence["Persistence"]; 
-    Persistence --> Database["Database"];
+    Manager["Presentation (Manager.py)"] <--> manage["Business (manage.py)"]; 
+    manage <--> Persistence["Persistence"]; 
+    Persistence <--> Database["Database"];
 ```
 
 ## Presentation Layer
 ### Request
 - ...
+```py
+{
+    None
+}
+```
+
+### Response
+- Success Response Body
+```py
+{
+    None
+}
+```
+
+- Error Response Body
+```py
+{
+    None
+}
+```
+
+## Business Layer
+### Request
+- ...
+```py
+{
+    None
+}
+```
+
 ### Response
 - Success Response Body
 ```py
@@ -36,20 +65,26 @@ graph TD;
     "data": None
 }
 ```
-## Business Layer
-### Request
-- ...
-### Response
-- Success Response Body
-
-
-- Error Response Body
-
 ## Persistence Layer
 ### Request
 - ...
+```py
+{
+    None
+}
+```
+
 ### Response
 - Success Response Body
-
+```py
+{
+    None
+}
+```
 
 - Error Response Body
+```py
+{
+    None
+}
+```
