@@ -6,6 +6,7 @@
 ### HTTP 상태 코드 목록
 | 코드 | HTTP |
 | ----- | ---------- |
+| 499 | TEMP_ERROR (개발용)|
 | 200 | SUCCESS |
 | 400 | CLIENT_ERROR |
 | 500 | SERVER_ERROR |
@@ -13,6 +14,7 @@
 ### 서비스 코드 목록 (수정 필요)
 | 코드 | 서비스 |
 | ----- | ---------- |
+| 0 | DEFAULT (개발용)|
 | 1 | LLM |
 | 2 | Database |
 | 3 | Video |
