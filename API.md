@@ -44,11 +44,13 @@ graph TD;
 ```py
 {
     "status": f"{StatusCode}",
-    "msg": f"{성공 메시지}",
+    "msg": "✅ Response Success",
     "error": None,
     "data": {
         "data1": "value1",
-        "data2": "value2"
+        "data2": "value2",
+        ...
+        "dataN": "valueN"
     }
 }
 ```
@@ -57,9 +59,9 @@ graph TD;
 ```py
 {
     "status": f"{StatusCode}",
-    "msg": f"{실패 메시지}",
+    "msg": "🛑 ErrorResponse",
     "error": {
-        "code": f"{StatusCode}{f'{번호}'.zfill(4)}",
+        "code": f"{StatusCode}{Service}{DetailCode}",
         "ex": ex
     },
     "data": None
