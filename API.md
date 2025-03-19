@@ -44,13 +44,13 @@ graph TD;
 ```py
 {
     "status": f"{StatusCode}",
-    "msg": "✅ Response Success",
+    "msg": "✅ SuccessResponse",
     "error": None,
     "data": {
-        "data1": "value1",
-        "data2": "value2",
+        "key1": "value1",
+        "key2": "value2",
         ...
-        "dataN": "valueN"
+        "keyN": "valueN"
     }
 }
 ```
