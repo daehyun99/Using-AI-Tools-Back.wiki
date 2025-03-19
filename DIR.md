@@ -1,4 +1,4 @@
-## Dir
+## app 구조
 ```
 app
 ├─common
