@@ -26,6 +26,8 @@ app
 │  ├─translatemanage.py
 │  ├─promptmanage.py
 │  └─llm_models.py
+├─test
+│  └─[테스트 코드]
 ├─tmp
 │  ├─docs
 │  │  ├─[문서1]
