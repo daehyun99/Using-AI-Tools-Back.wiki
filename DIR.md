@@ -1,12 +1,16 @@
 ## app 구조
 ```
 app
+├─api
+│  ├─exceptions.py
+│  └─response.py
 ├─common
 │  ├─status.py
-│  ├─response.py
+│  ├─const.py
 │  └─config.py
-├─errors
-│  └─exceptions.py
+├─database
+│  ├─conn.py
+│  └─schema.py
 ├─prompt
 │  ├─translate__prompt.txt
 │  └─VideoTitleEditer_prompt.txt

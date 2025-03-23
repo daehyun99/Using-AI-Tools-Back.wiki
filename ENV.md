@@ -13,26 +13,24 @@ pip install -y python-dotenv uvicorn fastapi pdf2zh openai-whisper python-docx y
 ```
 
 ## .env 생성 및 설정
-```
-DEEPL_AUTH_KEY = ""
-
-OPENAI_API_KEY = ""
-
-OPENAI_BASE_URL = ""
-
-OPENAI_MODEL = ""
-
-PYTHON_DONT_WRITE_BYTECODE = "True"
-
+```py
+# "production" or "development"
 ENV = "development"
 
-VIDEO_SAVE_PATH = ""app/tmp/videos/""
+# API keys
+DEEPL_AUTH_KEY = ""
+OPENAI_API_KEY = ""
 
-DOCS_SAVE_PATH = "app/tmp/docs/"
-
+# Models
+OPENAI_MODEL = "gpt-4o"
 whisperAI_MODEL_NAME = "tiny"
 
-PYTHON_DONT_WRITE_BYTECODE = "true"
+# Databases
+DB_USER = ""
+DB_PW = ""
+DB_HOST = "" 
+DB_PORT = ""
+DB_NAME = ""
 ```
 
 ### 실행
