@@ -4,7 +4,11 @@
 - [v0.4.0](https://github.com/daehyun99/Using-AI-Tools/milestone/6)
 - [v0.5.0](https://github.com/daehyun99/Using-AI-Tools/milestone/8)
 - [v1.0.0](https://github.com/daehyun99/Using-AI-Tools/milestone/3)
-- [v1.1.0](https://github.com/daehyun99/Using-AI-Tools/milestone/5)
+- [v1.0.1](https://github.com/daehyun99/Using-AI-Tools/milestone/5)
+- [v1.0.2](https://github.com/daehyun99/Using-AI-Tools/milestone/7)
+- [v1.0.3](https://github.com/daehyun99/Using-AI-Tools/milestone/9)
+
+
 
 ## 시맨틱 버전닝(SemVer)
 - `MAJOR.MINOR.PATCH` 형태로 구성됨.
