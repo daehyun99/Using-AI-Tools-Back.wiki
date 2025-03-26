@@ -11,7 +11,15 @@ graph TD;
 - ...
 ```py
 {
-    None
+    "data": {
+        "key1": "value1",
+        "key2": "value2",
+        ...
+        "keyN": "valueN"
+    },
+    "metadata": {
+        "correlation_id": uuid.uuid4()
+    }
 }
 ```
 
@@ -42,7 +50,7 @@ graph TD;
         "keyN": "valueN"
     },
     "metadata": {
-        "correlation_id": uuid.uuid4()
+        "correlation_id": correlation_id # Presentation Layer
     }
 }
 ```
