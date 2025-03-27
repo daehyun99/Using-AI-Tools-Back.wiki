@@ -7,6 +7,8 @@ app
 ├─common
 │  ├─status.py
 │  ├─const.py
+│  ├─lifespan.py
+│  ├─logger.py
 │  └─config.py
 ├─database
 │  ├─conn.py
@@ -25,6 +27,7 @@ app
 │  ├─filemanage.py
 │  ├─translatemanage.py
 │  ├─promptmanage.py
+│  ├─utils.py
 │  └─llm_models.py
 ├─test
 │  └─[테스트 코드]
