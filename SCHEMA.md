@@ -4,6 +4,7 @@
 | ----- | ----- | ----- | ----- |
 | id | INT | NOT NULL, AUTO_INCREMENT, PRIMARY KEY |  |
 | timestamp | TIMESTAMP | NOT NULL, DEFAULT CURRENT_TIMESTAMP | 로그가 기록된 시간 |
+| layer | VARCHAR(50) | NOT NULL | 로그가 기록된 계층 |
 | log_type | ENUM('request', 'response') | NOT NULL | 로그 유형: 요청(request) 또는 응답(response) |
 | correlation_id | VARCHAR(255) | NOT NULL, Indexed | 요청과 응답을 연계하기 위한 고유 식별자 |
 | status | VARCHAR(255) | DEFAULT NULL | 응답의 상태 코드 또는 메시지 (필요한 경우) |
