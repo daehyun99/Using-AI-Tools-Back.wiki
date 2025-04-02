@@ -26,11 +26,18 @@ OPENAI_MODEL = "gpt-4o"
 whisperAI_MODEL_NAME = "tiny"
 
 # Databases
+DB_HOST = db # docker-compose -> db # localhost -> "localhost"
 DB_USER = ""
 DB_PW = ""
-DB_HOST = "" 
 DB_PORT = ""
 DB_NAME = ""
+
+MYSQL_ROOT_PW = ""
+
+# E-mail
+Email_SENDER = "Using-AI-Tools"
+Email_LOGIN_ID = ""
+Email_LOGIN_PW = ""
 ```
 
 ### 실행
