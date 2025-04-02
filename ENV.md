@@ -41,13 +41,17 @@ Email_LOGIN_PW = ""
 ```
 
 ### 실행
-```cmd
+```sh
 uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
 - 도커 배포
-```cmd
+```sh
 docker build -t [Docker 계정]/fastapi-server:latest --load .
 
 docker run -d -p 8000:8000 [Docker 계정]/fastapi-server:latest
+
+# or
+
+docker-compose up --build
 ```
