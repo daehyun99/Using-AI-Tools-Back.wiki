@@ -3,31 +3,31 @@
 app
 ├─api
 │  ├─exceptions.py
+│  ├─request.py
 │  └─response.py
 ├─common
 │  ├─status.py
 │  ├─const.py
 │  ├─lifespan.py
 │  ├─logger.py
+│  ├─utils.py
 │  └─config.py
 ├─database
 │  ├─conn.py
 │  └─schema.py
 ├─prompt
-│  ├─translate__prompt.txt
-│  └─VideoTitleEditer_prompt.txt
+│  ├─[프롬프트1]
+│  └─[프롬프트2]
 ├─routes
 │  ├─FileManager.py
 │  ├─VideoManager.py
 │  ├─TranslateManager.py
-│  ├─SpeechToTexter.py
 │  └─PipeLine.py
 ├─services
 │  ├─videomanage.py
 │  ├─filemanage.py
 │  ├─translatemanage.py
 │  ├─promptmanage.py
-│  ├─utils.py
 │  └─llm_models.py
 ├─test
 │  └─[테스트 코드]
@@ -38,7 +38,14 @@ app
 │  └─videos
 │     ├─[영상1]
 │     └─[영상2]
-└─main.py
+├─docker-compose.yml
+├─Dockerfile
+├─init.sql
+│
+├─main.py
+├─models.py
+├─requirements.txt
+└─README.md
 ```
 
 - routes/💬💬Manager.py → 라우트 핸들러 (API 엔드포인트)
