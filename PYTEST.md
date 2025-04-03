@@ -1,6 +1,10 @@
 ## 실행 코드
 ```sh
 pytest tests/ --cov=.
+
+# or
+
+pytest tests/ --cov=. --cov-report=term-missing
 ```
 
 ## 테스트 목록
@@ -8,6 +12,10 @@ pytest tests/ --cov=.
 2. 예외 처리
 3. 데이터베이스 연결 및 쿼리 테스트
 4. 외부 서비스 연동 `mocking` 처리 (?)
+
+## 주의할 점
+1. 파일 이름은 `test_*.py` 또는 `*_test.py` 형식이어야 함
+2. 테스트 함수는 반드시 `def test_*():` 형태여야 `pytest`가 인식함
 
 ## Reference
 - [PyTest: 테스팅 프레임워크](https://wikidocs.net/226791)
