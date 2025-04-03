@@ -1,5 +1,4 @@
-
-### temps
+## temps
 | Column | Data Type | Constraints | Description |
 | ----- | ----- | ----- | ----- |
 | id | INT | NOT NULL, AUTO_INCREMENT, PRIMARY KEY |  |
@@ -11,3 +10,5 @@
 | msg | VARCHAR(255) | DEFAULT NULL | 로그 메시지 (상태 설명 등) |
 | error | JSON | DEFAULT NULL | 오류 발생 시 에러 정보 (JSON 형식) |
 | data | JSON | DEFAULT NULL | 요청 또는 응답에 포함된 데이터 (JSON 형식) |
+
+---
