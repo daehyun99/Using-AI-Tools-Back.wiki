@@ -1,3 +1,8 @@
+## 실행 코드
+```sh
+pytest tests/ --cov=.
+```
+
 ## 테스트 목록
 1. API 라우터 테스트 (FastAPI endpoint)
 2. 예외 처리
