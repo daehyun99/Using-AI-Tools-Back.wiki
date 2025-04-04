@@ -1,16 +1,20 @@
 ## 실행 코드
 ```sh
-pytest tests/ --cov=.
+pytest tests/ --cov=. -s
 
 # or
 
-pytest tests/ --cov=. --cov-report=term-missing
+pytest tests/ --cov=. --cov-report=term-missing -s
 ```
 
 ## 테스트 목록
 1. 통합 테스트 (FastAPI Endpoint)
 ```sh
-set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py
+set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py -s --cov=app --cov-report=term-missing
+
+# or
+
+set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py -s --cov=. --cov-report=term-missing
 ```
 2. 예외 처리
 3. 데이터베이스 연결 및 쿼리 테스트
