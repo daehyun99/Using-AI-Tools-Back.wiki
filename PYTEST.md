@@ -8,7 +8,10 @@ pytest tests/ --cov=. --cov-report=term-missing
 ```
 
 ## 테스트 목록
-1. API 라우터 테스트 (FastAPI endpoint)
+1. 통합 테스트 (FastAPI Endpoint)
+```sh
+set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py
+```
 2. 예외 처리
 3. 데이터베이스 연결 및 쿼리 테스트
 4. 외부 서비스 연동 `mocking` 처리 (?)
