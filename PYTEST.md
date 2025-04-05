@@ -9,6 +9,8 @@ pytest tests/ --cov=. --cov-report=term-missing -s
 
 ## 테스트 목록
 1. 통합 테스트 (FastAPI Endpoint)
+    - test_integration_speech2text.py
+    - test_integration_translate.py
 ```sh
 set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py -s --cov=app --cov-report=term-missing
 
@@ -18,6 +20,7 @@ set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py -s --co
 ```
 2. 예외 처리
 3. 데이터베이스 연결 및 쿼리 테스트
+    - test_database_connection.py
 4. 외부 서비스 연동 `mocking` 처리 (?)
 
 ## 주의할 점
