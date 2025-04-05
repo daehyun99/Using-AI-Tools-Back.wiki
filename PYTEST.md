@@ -7,10 +7,10 @@ pytest tests/ --cov=. -s
 pytest tests/ --cov=. --cov-report=term-missing -s
 ```
 
-## 테스트 목록
-1. 통합 테스트 (FastAPI Endpoint)
-    - test_integration_speech2text.py
-    - test_integration_translate.py
+## 테스트 로드맵
+### 통합 테스트 (FastAPI Endpoint) ([v0.6.0](https://github.com/daehyun99/Using-AI-Tools/milestone/10))
+- test_integration_speech2text.py
+- test_integration_translate.py
 ```sh
 set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py -s --cov=app --cov-report=term-missing
 
@@ -18,10 +18,72 @@ set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py -s --co
 
 set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py -s --cov=. --cov-report=term-missing
 ```
-2. 예외 처리
-3. 데이터베이스 연결 및 쿼리 테스트
+- 데이터베이스 연결 및 쿼리 테스트
     - test_database_connection.py
-4. 외부 서비스 연동 `mocking` 처리 (?)
+
+### 기능 단위 테스트 ([temp-mileston (pytest)](https://github.com/daehyun99/Using-AI-Tools/milestone/13))
+- Speech2Text
+    ```py
+    Todo
+    1. download_video 실패
+        - 클라이언트
+            - 잘못된 형식의 URL, 존재하지 않는 URL
+            - 삭제된 영상, 비공개 영상
+        - 서버
+            - 네트워크 문제
+            - 디스크 용량 부족
+            - yt_dlp, ffmpeg
+
+    2. rename_video 실패
+        - 클라이언트
+            - None
+        - 서버
+            - None
+
+    3. transcribe 실패
+        - 클라이언트
+            - None
+        - 서버
+            - None
+
+    4. delete_video 실패
+        - 클라이언트
+            - None
+        - 서버
+            - None
+
+    5. delete_file 실패
+        - 클라이언트
+            - None
+        - 서버
+            - None
+
+    ```
+- Translate
+    ```py
+    Todo
+    1. upload_file 실패
+        - 클라이언트
+            - None
+        - 서버
+            - None
+
+    2. translate_ 실패
+        - 클라이언트
+            - None
+        - 서버
+            - None
+        
+    3. delete_file 실패
+        - 클라이언트
+            - None
+        - 서버
+            - None
+
+    ```
+
+### 성능 테스트 ([None]())
+- None
 
 ## 주의할 점
 1. 파일 이름은 `test_*.py` 또는 `*_test.py` 형식이어야 함
