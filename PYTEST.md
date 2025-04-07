@@ -10,16 +10,13 @@ pytest tests/ --cov=. --cov-report=term-missing -s
 ## 테스트 로드맵
 ### 통합 테스트 (FastAPI Endpoint) ([v0.6.0](https://github.com/daehyun99/Using-AI-Tools/milestone/10))
 - test_integration_speech2text.py
-- test_integration_translate.py
 ```sh
 set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py -s --cov=app --cov-report=term-missing
-
-# or
-
-set RUN_INTEGRATION=true && pytest tests/test_integration_speech2text.py -s --cov=. --cov-report=term-missing
 ```
-- 데이터베이스 연결 및 쿼리 테스트
-    - test_database_connection.py
+- test_integration_translate.py
+```sh
+set RUN_INTEGRATION=true && pytest tests/test_integration_translate.py -s --cov=app --cov-report=term-missing
+```
 
 ### 기능 단위 테스트 ([temp-mileston (pytest)](https://github.com/daehyun99/Using-AI-Tools/milestone/13))
 - Speech2Text
