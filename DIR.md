@@ -29,8 +29,8 @@ app
 │  ├─translatemanage.py
 │  ├─promptmanage.py
 │  └─llm_models.py
-├─test
-│  └─[테스트 코드]
+├─tests
+│  └─[테스트 코드 및 테스트용 파일]
 ├─tmp
 │  ├─docs
 │  │  ├─[문서1]
